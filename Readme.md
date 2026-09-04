@@ -130,6 +130,6 @@ The project uses `.xcconfig` to inject the API key at build time without committ
 
 | Requirement | Version |
 |---|---|
-| iOS | 17.0+ |
+| iOS | 15.0+ |
 | Xcode | 16.0+ |
-| Swift | 5.10+ |
+| Swift | 5 language mode |
